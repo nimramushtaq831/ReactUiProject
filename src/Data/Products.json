@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": " Aurora Classic",
+    "price": 12999,
+    "image": "/product1.jpg",
+    "description": "A timeless rose-gold wristwatch with a minimal dial design, ideal for elegant occasions.",
+    "status": "In Stock"
+  },
+  {
+    "id": 2,
+    "name": " Eclipse Noir",
+    "price": 15999,
+    "image": "/product2.jpg",
+    "description": "Bold and refined — a black dial with golden markers that defines modern luxury.",
+    "status": "In Stock"
+  },
+  {
+    "id": 3,
+    "name": " Serene Silver",
+    "price": 11999,
+    "image": "/product3.jpg",
+    "description": "Minimalist design with a polished silver mesh strap that complements every outfit.",
+    "status": "Sold Out"
+  },
+  {
+    "id": 4,
+    "name": " Voyager Chrono",
+    "price": 18999,
+    "image": "/product4.jpg",
+    "description": "Built for adventure — a chronograph design combining performance with precision.",
+    "status": "In Stock"
+  },
+  {
+    "id": 5,
+    "name": " Blush Petite",
+    "price": 29499,
+    "image": "/product5.jpg",
+    "description": "Soft blush tones with a sleek design, perfect for your daily casual style.",
+    "status": "In Stock"
+  },
+  {
+    "id": 6,
+    "name": " Titan Edge",
+    "price": 17999,
+    "image": "/product6.jpg",
+    "description": "Ultra-thin luxury watch crafted for comfort and confidence at formal events.",
+    "status": "Sold Out"
+  },
+  {
+    "id": 7,
+    "name": " Luna Charm",
+    "price": 13999,
+    "image": "/product7.jpg",
+    "description": "Shimmering gold design with crystal accents, a statement of timeless beauty.",
+    "status": "In Stock"
+  },
+  {
+    "id": 8,
+    "name": " Zenith Pro",
+    "price": 19599,
+    "image": "/product8.jpg",
+    "description": "Performance-driven design with water resistance and a rugged metallic body.",
+    "status": "In Stock"
+  },
+  {
+    "id": 9,
+    "name": " Crystal Bloom",
+    "price": 14999,
+    "image": "/product9.jpg",
+    "description": "A radiant champagne dial paired with crystal detailing for a luxurious look.",
+    "status": "Sold Out"
+  },
+  {
+    "id": 10,
+    "name": " Chronos Steel",
+    "price": 16999,
+    "image": "/product10.jpg",
+    "description": "A bold chronograph with a brushed silver finish for timeless masculine style.",
+    "status": "In Stock"
+  },
+  {
+    "id": 11,
+    "name": " Pearl Muse",
+    "price": 13499,
+    "image": "/product11.jpg",
+    "description": "Graceful white dial with golden lining — simplicity meets sophistication.",
+    "status": "In Stock"
+  },
+  {
+    "id": 12,
+    "name": " Atlas Chrono",
+    "price": 18999,
+    "image": "/product12.jpg",
+    "description": "Adventure-inspired chronograph built for explorers and outdoor enthusiasts.",
+    "status": "Sold Out"
+  },
+  {
+    "id": 13,
+    "name": " Rose Luxe",
+    "price": 12999,
+    "image": "/product13.jpg",
+    "description": "A rose-gold beauty featuring a slim mesh strap and luminous dial finish.",
+    "status": "In Stock"
+  },
+  {
+    "id": 14,
+    "name": " Horizon Dual",
+    "price": 15999,
+    "image": "/product14.jpg",
+    "description": "Contemporary dual-tone watch offering sleek sophistication and style.",
+    "status": "In Stock"
+  },
+  {
+    "id": 15,
+    "name": " Velvet Shine",
+    "price": 10999,
+    "image": "/product15.jpg",
+    "description": "Soft lavender hue paired with silver hands — subtle and feminine charm.",
+    "status": "Sold Out"
+  },
+  {
+    "id": 16,
+    "name": " Nova Chrono",
+    "price": 17999,
+    "image": "/product16.jpg",
+    "description": "Chronograph watch with precise timing functions for the active lifestyle.",
+    "status": "In Stock"
+  },
+  {
+    "id": 17,
+    "name": " Dusk Minimal",
+    "price": 11999,
+    "image": "/product17.jpg",
+    "description": "Minimalist rose-toned dial with matte grey mesh for modern subtlety.",
+    "status": "In Stock"
+  },
+  {
+    "id": 18,
+    "name": " Regal Chrono",
+    "price": 19999,
+    "image": "/product18.jpg",
+    "description": "Regal design with gold bezel and black dial for an unmatched royal appeal.",
+    "status": "Sold Out"
+  },
+  {
+    "id": 19,
+    "name": " Bloom Petite",
+    "price": 29999,
+    "image": "/product19.jpg",
+    "description": "Delicate peach dial in a petite frame — perfect for everyday elegance.",
+    "status": "In Stock"
+  },
+  {
+    "id": 20,
+    "name": " Stratos Edge",
+    "price": 18999,
+    "image": "/product20.jpg",
+    "description": "Sharp design with a matte black finish for a bold, confident look.",
+    "status": "In Stock"
+  },
+  {
+    "id": 21,
+    "name": " Starlit Grace",
+    "price": 13999,
+    "image": "/product21.jpg",
+    "description": "Elegant champagne dial with delicate crystal markers — a touch of grace.",
+    "status": "Sold Out"
+  },
+  {
+    "id": 22,
+    "name": " Orion Chrono",
+    "price": 17999,
+    "image": "/product22.jpg",
+    "description": "Classic chronograph with a royal blue dial and sturdy stainless steel strap.",
+    "status": "In Stock"
+  },
+  {
+    "id": 23,
+    "name": " Misty Pearl",
+    "price": 12499,
+    "image": "/product23.jpg",
+    "description": "A pure pearl dial paired with a soft mesh strap for subtle refinement.",
+    "status": "In Stock"
+  },
+  {
+    "id": 24,
+    "name": " Aero Chrono",
+    "price": 19999,
+    "image": "/product24.jpg",
+    "description": "Sporty chronograph with red accents, engineered for durability and precision.",
+    "status": "In Stock"
+  },
+  {
+    "id": 25,
+    "name": " Petal Gold",
+    "price": 13499,
+    "image": "./product25.jpg",
+    "description": "Delicate rose-gold watch with floral dial details for a refined look.",
+    "status": "Sold Out"
+  },
+  {
+    "id": 26,
+    "name": " Metro Chrono",
+    "price": 16999,
+    "image": "/product26.jpg",
+    "description": "Modern chronograph built for the city lifestyle — stylish yet powerful.",
+    "status": "In Stock"
+  },
+  {
+    "id": 27,
+    "name": " Daisy Mesh",
+    "price": 11499,
+    "image": "/product27.jpg",
+    "description": "Soft beige-gold tones with floral charm — effortless everyday fashion.",
+    "status": "In Stock"
+  },
+  {
+    "id": 28,
+    "name": " Tempo Steel",
+    "price": 18999,
+    "image": "/product28.jpg",
+    "description": "Luxury steel chronograph that blends bold aesthetics with mechanical precision.",
+    "status": "Sold Out"
+  },
+  {
+    "id": 29,
+    "name": " Opal Luxe",
+    "price": 14999,
+    "image": "/product29.jpg",
+    "description": "Ivory white dial with opal shimmer — soft elegance meets premium craftsmanship.",
+    "status": "In Stock"
+  },
+  {
+    "id": 30,
+    "name": " Eclipse Steel",
+    "price": 19999,
+    "image": "/product30.jpg",
+    "description": "A refined stainless steel masterpiece featuring luminous black detailing.",
+    "status": "In Stock"
+  }
+]
